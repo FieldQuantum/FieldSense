@@ -1,10 +1,10 @@
-# FSmodel-130M: statement
+# FieldSense: statement
 
-FSmodel-130M (version 0.5.1) is a 130M-parameter attention-based machine-learning interatomic
-potential for inorganic materials. This repository is a standalone inference implementation; it
-depends only on PyTorch, NumPy and ASE. Energies are predicted per atom; forces and stress are
-gradients of the energy for a fixed neighbor graph. Inference averages over 12 fixed rotations of
-each structure.
+FieldSense (version 0.5.1, `fsmodel-130m` in file names) is a 130M-parameter attention-based
+machine-learning interatomic potential for inorganic materials. This repository is a standalone
+inference implementation; it depends only on PyTorch, NumPy and ASE. Energies are predicted per
+atom; forces and stress are gradients of the energy for a fixed neighbor graph. Inference averages
+over 12 fixed rotations of each structure.
 
 The neighbor graph includes every periodic image within 6 Å. Each atom keeps its 120 nearest
 neighbors; 120 is a nominal cut, not a strict maximum: if the 120th neighbor is tied in distance

@@ -1,7 +1,7 @@
 # FieldSense
 
-Inference code (ASE calculator) for the FSmodel machine-learning interatomic potential.
-The Python package is `fsmodel`.
+Inference code (ASE calculator) for the FieldSense machine-learning interatomic potential
+(130M parameters). The Python package is `fsmodel`.
 
 ## Install
 
