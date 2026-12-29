@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "FSmodel"
+version = "0.5.1"
+description = "FS machine-learning interatomic potential (inference)"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+dependencies = ["torch>=2.1", "numpy", "ase>=3.22"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
